@@ -1,0 +1,37 @@
+﻿# 运行命令: node tests/mock-selftest.mjs
+
+[mock 自测] 初始化
+  ✅ WorkBuddyCloud 已注入
+  ✅ CFMock 已注入
+  ✅ client.database.from 可用
+
+[1] insert
+  ✅ 返回 data 数组
+  ✅ id 自增为 1
+  ✅ select 只投影所需字段
+
+[2] 增量查询 gt + eq + order
+  ✅ 只返回本 room
+  ✅ id 严格大于游标
+  ✅ 返回 1 条
+
+[3] update
+  ✅ update 命中 1 行
+  ✅ visible 已改为 false
+  ✅ 再次查询已持久化
+
+[4] 故障注入 failRate=1
+  ✅ 返回 error 而非抛异常
+  ✅ error.message 可读
+
+[5] 重复注入 duplicateRate=1
+  ✅ 出现重复 id
+
+[6] 幂等与清空
+  ✅ dump 返回全表
+  ✅ clear 后为空
+
+结果：17 通过 / 0 失败
+
+
+# 退出码: 0
