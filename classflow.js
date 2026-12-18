@@ -50,7 +50,11 @@
   function trim(v){ return String(v == null ? "" : v).trim(); }
   function byId(id){ return document.getElementById(id); }
   function baseHref(){
-    try { return decodeURIComponent(location.pathname).indexOf("html教材") > -1 ? "" : "../html教材/"; }
+    try {
+      /* 独立实测页没有 html教材/ 目录，可用页面配置指向课程在线教材；原教材页保持原逻辑 */
+      if(window.__CF_BASE_HREF__) return window.__CF_BASE_HREF__;
+      return decodeURIComponent(location.pathname).indexOf("html教材") > -1 ? "" : "../html教材/";
+    }
     catch(e){ return ""; }
   }
   function isHomepage(){

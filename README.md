@@ -26,7 +26,7 @@ node --check classflow.js
 node --check classflow-cloud.js
 node --check classflow-archive.js
 
-node tests/run-tests.mjs        # 43 项自动化断言
+node tests/run-tests.mjs        # 45 项自动化断言
 node tests/mock-selftest.mjs    # 17 项 mock 自测
 ```
 

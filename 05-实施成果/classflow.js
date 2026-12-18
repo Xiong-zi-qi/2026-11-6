@@ -36,7 +36,7 @@
     rosterView: {filter:"全部", keyword:""},
     xlsxPromise: null,
     githubToken: "",
-    live: {dmStop:null, qStop:null, lastDm:0, lastQ:0, currentQ:0, dmList:[], room:"", dmSeen:{}, qSeen:{}, degraded:false}
+    live: {dmStop:null, qStop:null, lastDm:0, lastQ:0, currentQ:0, dmList:[], room:"", syncKey:"", dmSeen:{}, qSeen:{}, degraded:false}
   };
 
   function cloud(){ return window.ClassFlowCloud || null; }
@@ -50,7 +50,11 @@
   function trim(v){ return String(v == null ? "" : v).trim(); }
   function byId(id){ return document.getElementById(id); }
   function baseHref(){
-    try { return decodeURIComponent(location.pathname).indexOf("html教材") > -1 ? "" : "../html教材/"; }
+    try {
+      /* 独立实测页没有 html教材/ 目录，可用页面配置指向课程在线教材；原教材页保持原逻辑 */
+      if(window.__CF_BASE_HREF__) return window.__CF_BASE_HREF__;
+      return decodeURIComponent(location.pathname).indexOf("html教材") > -1 ? "" : "../html教材/";
+    }
     catch(e){ return ""; }
   }
   function isHomepage(){
@@ -1243,7 +1247,11 @@
   }
   function cursorKey(kind){
     var id = liveIdentity();
-    return "isad_classflow_" + kind + "_cursor_v1_" + (id ? id.room : "");
+    var key = id ? ((id.room || "") + "|" + (id.role || "") + "|" + (id.nickname || "")) : "";
+    return "isad_classflow_" + kind + "_cursor_v1_" + encodeURIComponent(key);
+  }
+  function liveSyncKey(id){
+    return id ? ((id.room || "") + "|" + (id.role || "") + "|" + (id.nickname || "")) : "";
   }
   function loadCursor(kind){
     try { return parseInt(sessionStorage.getItem(cursorKey(kind)) || "0", 10) || 0; } catch(e){ return 0; }
@@ -1261,9 +1269,10 @@
     stopLiveSync();
     var id = liveIdentity();
     if(!id || !hasCloud()) return;
-    var room = id.room || cloud().config.defaultRoom;
-    if(state.live.room !== room){
-      state.live.room = room;
+    var syncKey = liveSyncKey(id);
+    if(state.live.syncKey !== syncKey){
+      state.live.syncKey = syncKey;
+      state.live.room = id.room || cloud().config.defaultRoom;
       state.live.dmSeen = {};
       state.live.qSeen = {};
       state.live.lastDm = loadCursor("dm");
