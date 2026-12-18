@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClassFlow v1.1 实测页（本地 mock）</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="demo.css">
+</head>
+<body>
+
+<main class="demo-page">
+  <h1>ClassFlow v1.1 实测页</h1>
+  <p class="lead">
+    本页用于在<strong>不接触线上生产数据</strong>的前提下，实测 ClassFlow v1.1 的改进
+    （名单校验 / 答题统计 / 教师口令哈希 / 轮询降级 / 课堂数据归档）以及原有五类功能。
+    页面强制启用本地 mock：所有“云端”读写都发生在浏览器内存里，刷新即清空。
+  </p>
+
+  <div class="demo-card">
+    <h3>① 展开工具条</h3>
+    <ol>
+      <li>点右下角蓝色的 <code>CF ClassFlow ›</code> 按钮，展开六个工具（名单/互动/弹幕/练习/上传/归档）。</li>
+      <li>首次展开若自动弹出“导入名单”，属正常行为（首页引导）。</li>
+    </ol>
+  </div>
+
+  <div class="demo-card">
+    <h3>② 名单导入 <span class="demo-tag">A1 已改造</span></h3>
+    <ol>
+      <li>点「名单」→ 粘贴下面这段测试数据（含 2 个重复学号、1 个 9 位学号、1 个空专业）：</li>
+    </ol>
+    <pre style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:12px;font-size:12px;overflow:auto;">序号,学号,姓名,专业
+1,20230001,张明,档案学
+2,20230002,李红,图书馆学
+3,20230001,王强,档案学
+4,2023000,赵敏,情报学
+5,20230005,陈静,</pre>
+    <ol start="2">
+      <li>看预览区（v1.1 行为）：顶部显示“识别 5 行 / 可导入 3 行 / 跳过 2 行”；第 4 行（重复）、第 5 行（9 位学号）标红；第 6 行专业为空显示“未填写”并标黄。</li>
+      <li>点「确认导入」→ 应显示“成功 3 行 / 跳过 2 行”，并列出异常明细。</li>
+    </ol>
+  </div>
+
+  <div class="demo-card">
+    <h3>③ 考勤标记</h3>
+    <ol>
+      <li>点「名单」→ 在表格里把某个学生的状态下拉改成“缺勤”，填一句备注。</li>
+      <li>刷新页面 → 状态仍在（存在 localStorage）；换浏览器/清缓存则丢失（这是仍未改变的 P2 边界）。</li>
+    </ol>
+  </div>
+
+  <div class="demo-card">
+    <h3>④ 云端互动 <span class="demo-tag">已启用 mock</span></h3>
+    <ol>
+      <li>点「互动」→ 身份选“学生” → 课堂号保持 <code>ISAD</code> → 昵称随便填 → 进入课堂。</li>
+      <li>发送一条弹幕。因为 mock 不区分两端角色，可再点「互动」→“切换身份”→ 以教师进入，观察弹幕列表。</li>
+      <li>教师端发布一道题（4 个选项），再切回学生端答题，最后点「答题统计」看分布。</li>
+    </ol>
+  </div>
+
+  <div class="demo-card">
+    <h3>⑤ 异常场景（实测“降级”与“去重”）</h3>
+    <ol>
+      <li>先进入课堂（学生或教师均可）→ 把左下角控制条的 <strong>失败率</strong> 拉到 100% → 等待约 6~10 秒：应出现“网络不稳定，同步已降级并暂停轮询”提示，且不再持续请求。</li>
+      <li>把失败率调回 0，点「重置」；复测：页面可见或网络恢复时自动补拉。</li>
+      <li>把 <strong>重复率</strong> 拉到 100%：mock 会对同一条弹幕返回重复行，教师端应只上屏一次（去重）。</li>
+    </ol>
+  </div>
+
+  <div class="demo-card">
+    <h3>⑥ 练习入口与上传</h3>
+    <ol>
+      <li>点「练习」→ 观察入口是否正常打开。</li>
+      <li>点「上传」→ 会要求输入 GitHub PAT。<strong>实测时不要真的填令牌</strong>，只看界面与提示即可（避免令牌泄露）。</li>
+    </ol>
+  </div>
+
+  <div class="demo-card">
+    <h3>⑦ 课堂数据归档 <span class="demo-tag">A5 · 需要 PAT</span></h3>
+    <ol>
+      <li>以教师身份进入课堂（口令使用老师题面中的教师演示口令），点「归档」，填写自己的仓库 owner/repo（如 <code>Xiong-zi-qi/2026-11-6</code>）与 PAT。</li>
+      <li>点「生成并归档」→ 观察状态栏逐个文件写入；完成后仓库会出现 <code>data/日期/classroom-ISAD/</code> 下的 7 个 JSON。</li>
+      <li>若不想填真实 PAT，可只观察弹窗界面，然后改用 <code>node tests/run-tests.mjs</code> 的归档用例验证本地快照生成；若真实归档，测试后建议立即吊销该 PAT。</li>
+    </ol>
+  </div>
+
+  <p class="lead" style="margin-top:24px">
+    <strong>注意</strong>：本页未包含 <code>vendor/xlsx.full.min.js</code>，故不支持 Excel 文件导入；
+    名单测试请使用上面的粘贴数据或 CSV 文件。
+  </p>
+</main>
+
+<!-- 强制启用 mock：必须在 mock-cloud.js 之前设置 -->
+<script>window.__CF_MOCK__ = true;</script>
+<script src="mock-cloud.js"></script>
+<script src="classflow-cloud.js"></script>
+<script src="classflow-archive.js"></script>
+<script src="classflow.js"></script>
+
+<!-- mock 控制条：仅本页使用，不进入交付代码 -->
+<div class="mock-bar" id="mockBar">
+  <span class="mock-flag">● MOCK</span>
+  <label>失败率 <input id="mkFail" type="range" min="0" max="100" value="0"><span id="mkFailV">0%</span></label>
+  <label>重复率 <input id="mkDup" type="range" min="0" max="100" value="0"><span id="mkDupV">0%</span></label>
+  <label>延迟 <input id="mkLat" type="range" min="0" max="1500" step="50" value="120"><span id="mkLatV">120ms</span></label>
+  <button type="button" id="mkReset">重置</button>
+  <button type="button" id="mkClear">清空数据</button>
+</div>
+
+<script>
+(function(){
+  if(!window.CFMock) return;
+  var fail = document.getElementById("mkFail"), failV = document.getElementById("mkFailV");
+  var dup  = document.getElementById("mkDup"),  dupV  = document.getElementById("mkDupV");
+  var lat  = document.getElementById("mkLat"),  latV  = document.getElementById("mkLatV");
+
+  fail.addEventListener("input", function(){
+    var v = Number(fail.value) / 100;
+    CFMock.setFailRate(v); failV.textContent = fail.value + "%";
+  });
+  dup.addEventListener("input", function(){
+    var v = Number(dup.value) / 100;
+    CFMock.setDuplicateRate(v); dupV.textContent = dup.value + "%";
+  });
+  lat.addEventListener("input", function(){
+    CFMock.setLatency(Number(lat.value)); latV.textContent = lat.value + "ms";
+  });
+  document.getElementById("mkReset").addEventListener("click", function(){
+    CFMock.reset(); fail.value = 0; dup.value = 0; lat.value = 120;
+    failV.textContent = "0%"; dupV.textContent = "0%"; latV.textContent = "120ms";
+  });
+  document.getElementById("mkClear").addEventListener("click", function(){
+    CFMock.clear();
+    if(window.ClassFlowCloud && window.ClassFlowCloud.getIdentity){
+      // 身份保留，只清数据
+    }
+    alert("mock 内存数据已清空（刷新页面等效）");
+  });
+})();
+</script>
+</body>
+</html>

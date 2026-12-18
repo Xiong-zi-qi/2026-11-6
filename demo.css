@@ -1,0 +1,96 @@
+/* ===========================================================
+   demo.css · ClassFlow 实测页的最小样式
+   说明：若仓库中已有 style.css，两者会叠加（style.css 优先）；
+        没有 style.css 时，本文件保证悬浮条与弹窗可用、可截图。
+   =========================================================== */
+
+.cf-dock{
+  position: fixed; right: 0; bottom: 18%; z-index: 9999;
+  display: flex; align-items: center; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+}
+.cf-tools{
+  display: flex; flex-direction: column; gap: 6px;
+  margin-right: 8px; padding: 8px; border-radius: 14px;
+  background: #fff; box-shadow: 0 8px 28px rgba(15,23,42,.18);
+  border: 1px solid #e2e8f0;
+}
+.cf-tool{
+  display: flex; align-items: center; gap: 8px; width: 96px;
+  padding: 8px 10px; border: 0; border-radius: 10px; cursor: pointer;
+  background: #f8fafc; color: #1e293b; font-size: 13px; text-align: left;
+}
+.cf-tool:hover{ background: #eef2ff; }
+.cf-tool .cf-ico{
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 22px; height: 22px; border-radius: 6px;
+  background: #4f46e5; color: #fff; font-size: 12px; font-weight: 600;
+}
+.cf-toggle{
+  display: flex; align-items: center; gap: 6px; padding: 12px 14px;
+  border: 0; border-radius: 14px 0 0 14px; cursor: pointer;
+  background: #4f46e5; color: #fff; font-weight: 600; font-size: 13px;
+  box-shadow: 0 8px 24px rgba(79,70,229,.35);
+}
+.cf-toggle .cf-mark{ font-weight: 800; }
+.cf-toggle .cf-arrow{ opacity: .8; }
+
+.cf-modal{
+  position: fixed; inset: 0; z-index: 10000;
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(15,23,42,.45); padding: 16px;
+}
+.cf-modal[hidden]{ display: none; }
+.cf-modal-card{
+  width: min(760px, 100%); max-height: 86vh; overflow: auto;
+  background: #fff; border-radius: 16px; box-shadow: 0 24px 60px rgba(15,23,42,.35);
+  font-family: -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+}
+.cf-modal-head{ display: flex; align-items: center; justify-content: space-between; padding: 16px 20px; border-bottom: 1px solid #eef2f7; }
+.cf-modal-title{ margin: 0; font-size: 16px; }
+.cf-modal-body{ padding: 16px 20px; font-size: 14px; color: #1e293b; }
+.cf-modal-foot{ display: flex; flex-wrap: wrap; gap: 8px; padding: 14px 20px; border-top: 1px solid #eef2f7; }
+
+.cf-btn{
+  padding: 8px 14px; border: 0; border-radius: 9px; cursor: pointer;
+  background: #4f46e5; color: #fff; font-size: 13px; font-weight: 600;
+}
+.cf-btn.ghost{ background: #f1f5f9; color: #334155; }
+.cf-btn.danger{ background: #fee2e2; color: #b91c1c; }
+.cf-field{ display: flex; flex-direction: column; gap: 6px; margin: 10px 0; }
+.cf-field > span{ font-size: 12px; color: #64748b; }
+.cf-field input, .cf-field select, .cf-field textarea{
+  padding: 9px 10px; border: 1px solid #dbe3ee; border-radius: 9px; font-size: 13px;
+}
+.cf-sub{ font-size: 12px; color: #64748b; line-height: 1.7; }
+.cf-check{ display: flex; gap: 8px; align-items: center; font-size: 13px; }
+
+.cf-table-scroll{ overflow: auto; max-height: 320px; border: 1px solid #eef2f7; border-radius: 10px; }
+.cf-table{ width: 100%; border-collapse: collapse; font-size: 13px; }
+.cf-table th, .cf-table td{ padding: 7px 10px; border-bottom: 1px solid #f1f5f9; text-align: left; white-space: nowrap; }
+.cf-table thead th{ position: sticky; top: 0; background: #f8fafc; }
+.cf-empty{ padding: 18px; text-align: center; color: #94a3b8; }
+
+.cf-stats{ display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+.cf-stat{ padding: 6px 10px; border-radius: 999px; background: #f1f5f9; font-size: 12px; }
+
+/* 实测页自身的排版 */
+.demo-page{ max-width: 860px; margin: 0 auto; padding: 40px 20px 120px; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; color: #0f172a; }
+.demo-page h1{ font-size: 24px; margin: 0 0 8px; }
+.demo-page .lead{ color: #475569; line-height: 1.8; font-size: 14px; }
+.demo-card{ border: 1px solid #e2e8f0; border-radius: 14px; padding: 16px 18px; margin: 14px 0; background: #fff; }
+.demo-card h3{ margin: 0 0 6px; font-size: 15px; }
+.demo-card ol{ margin: 6px 0 0; padding-left: 20px; color: #334155; font-size: 13px; line-height: 1.9; }
+.demo-tag{ display: inline-block; padding: 2px 8px; border-radius: 999px; background: #eef2ff; color: #4338ca; font-size: 11px; margin-left: 6px; }
+
+/* mock 控制条 */
+.mock-bar{
+  position: fixed; left: 12px; bottom: 12px; z-index: 10001;
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+  padding: 8px 12px; border-radius: 12px; font-size: 12px;
+  background: #0f172a; color: #e2e8f0; box-shadow: 0 10px 30px rgba(15,23,42,.4);
+  font-family: -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+}
+.mock-bar label{ display: flex; align-items: center; gap: 6px; }
+.mock-bar input[type=range]{ width: 90px; }
+.mock-bar button{ padding: 4px 9px; border: 0; border-radius: 7px; background: #334155; color: #e2e8f0; cursor: pointer; font-size: 12px; }
+.mock-bar .mock-flag{ color: #34d399; font-weight: 700; }
