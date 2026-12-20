@@ -8,7 +8,7 @@
 
   var STORE_KEY  = "isad_classflow_roster_v1";
   var SESSION_KEY = "isad_classflow_prompted_v1";
-  var ROSTER_URL = "../%E9%80%89%E8%AF%BE%E5%90%8D%E5%8D%95.json";
+  var ROSTER_URL = window.__CF_ROSTER_URL__ || "../%E9%80%89%E8%AF%BE%E5%90%8D%E5%8D%95.json";
   var REPO_FILE = "选课名单.json";
   var XLSX_LIB = "../vendor/xlsx.full.min.js";
   var DB_NAME = "isad-classflow";
