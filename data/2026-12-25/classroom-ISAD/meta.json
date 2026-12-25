@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "classroom_id": "ISAD",
+  "exported_at": "2026-12-25T11:10:04.772Z",
+  "source": "ClassFlow",
+  "privacy": "student_hash=sha256(salt+学号) 前 16 位；姓名已掩码；不写入原始学号、教师口令与正确答案",
+  "counts": {
+    "roster": 75,
+    "attendance": 75,
+    "danmaku": 0,
+    "questions": 1,
+    "answers": 1
+  }
+}
