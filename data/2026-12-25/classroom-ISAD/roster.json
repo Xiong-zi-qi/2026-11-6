@@ -1,0 +1,452 @@
+[
+  {
+    "student_hash": "3778ab5d8881f056",
+    "name_masked": "李*琪",
+    "major": "信息资源管理",
+    "seq": 1
+  },
+  {
+    "student_hash": "785f667bd0e535da",
+    "name_masked": "胡*",
+    "major": "档案学",
+    "seq": 2
+  },
+  {
+    "student_hash": "5eca6e1211b91363",
+    "name_masked": "徐*涛",
+    "major": "信息资源管理",
+    "seq": 3
+  },
+  {
+    "student_hash": "ab070cb98fe6c42b",
+    "name_masked": "张*宇",
+    "major": "档案学",
+    "seq": 4
+  },
+  {
+    "student_hash": "c1e5dc6dcd972403",
+    "name_masked": "赫****呢",
+    "major": "信息资源管理",
+    "seq": 5
+  },
+  {
+    "student_hash": "7aaf163b2872a3f6",
+    "name_masked": "顾*僖",
+    "major": "信息资源管理",
+    "seq": 6
+  },
+  {
+    "student_hash": "57d6c6e59fb008e5",
+    "name_masked": "窦*琦",
+    "major": "信息资源管理",
+    "seq": 7
+  },
+  {
+    "student_hash": "fac3dd40524bc59c",
+    "name_masked": "吴*逸",
+    "major": "信息资源管理",
+    "seq": 8
+  },
+  {
+    "student_hash": "1c0fcceec3bd86f4",
+    "name_masked": "龚*浓",
+    "major": "信息资源管理",
+    "seq": 9
+  },
+  {
+    "student_hash": "d28e9cae08d311ed",
+    "name_masked": "王*怡",
+    "major": "档案学",
+    "seq": 10
+  },
+  {
+    "student_hash": "841fd554a023e8c7",
+    "name_masked": "陆*宇",
+    "major": "档案学",
+    "seq": 11
+  },
+  {
+    "student_hash": "77be507cf389285f",
+    "name_masked": "王*予",
+    "major": "信息资源管理",
+    "seq": 12
+  },
+  {
+    "student_hash": "e564a2fe9aaf19ff",
+    "name_masked": "徐*影",
+    "major": "档案学",
+    "seq": 13
+  },
+  {
+    "student_hash": "ade3130a564cf01a",
+    "name_masked": "李*媛",
+    "major": "信息资源管理",
+    "seq": 14
+  },
+  {
+    "student_hash": "93d61d9cccdaeee9",
+    "name_masked": "张*涵",
+    "major": "档案学",
+    "seq": 15
+  },
+  {
+    "student_hash": "49780a69e35b060d",
+    "name_masked": "姜*亿",
+    "major": "信息资源管理",
+    "seq": 16
+  },
+  {
+    "student_hash": "5c64b5f299506f4e",
+    "name_masked": "王*主",
+    "major": "信息资源管理",
+    "seq": 17
+  },
+  {
+    "student_hash": "fcacf2c0ec23c136",
+    "name_masked": "郭*晗",
+    "major": "档案学",
+    "seq": 18
+  },
+  {
+    "student_hash": "8974160d9e72eedd",
+    "name_masked": "丁*楠",
+    "major": "信息资源管理",
+    "seq": 19
+  },
+  {
+    "student_hash": "c1a5a6d680fafa01",
+    "name_masked": "江*宁",
+    "major": "档案学",
+    "seq": 20
+  },
+  {
+    "student_hash": "f1ed4c40fefb961a",
+    "name_masked": "唐*卓",
+    "major": "信息资源管理",
+    "seq": 21
+  },
+  {
+    "student_hash": "108ca511c8536317",
+    "name_masked": "周*豪",
+    "major": "档案学",
+    "seq": 22
+  },
+  {
+    "student_hash": "ffb001fd4271bd70",
+    "name_masked": "蔡*欣",
+    "major": "信息资源管理",
+    "seq": 23
+  },
+  {
+    "student_hash": "5e3028a7d120d164",
+    "name_masked": "夏*",
+    "major": "信息资源管理",
+    "seq": 24
+  },
+  {
+    "student_hash": "8628b96046cf5c9f",
+    "name_masked": "闫*菲",
+    "major": "信息资源管理",
+    "seq": 25
+  },
+  {
+    "student_hash": "d9d3b97a6e6e61ba",
+    "name_masked": "罗*",
+    "major": "信息资源管理",
+    "seq": 26
+  },
+  {
+    "student_hash": "a3afb3673654dc13",
+    "name_masked": "肖*霖",
+    "major": "信息资源管理",
+    "seq": 27
+  },
+  {
+    "student_hash": "2580e68b97bbea53",
+    "name_masked": "江*欣",
+    "major": "信息资源管理",
+    "seq": 28
+  },
+  {
+    "student_hash": "c4de1db859bae71a",
+    "name_masked": "刘*霏",
+    "major": "信息资源管理",
+    "seq": 29
+  },
+  {
+    "student_hash": "60b9e2ec74c574d8",
+    "name_masked": "王*缘",
+    "major": "信息资源管理",
+    "seq": 30
+  },
+  {
+    "student_hash": "a3ea31189d727c9c",
+    "name_masked": "甘*涵",
+    "major": "档案学",
+    "seq": 31
+  },
+  {
+    "student_hash": "78113fd80edcb808",
+    "name_masked": "李*妍",
+    "major": "信息资源管理",
+    "seq": 32
+  },
+  {
+    "student_hash": "7dbf319c8bbc99e8",
+    "name_masked": "王*",
+    "major": "信息资源管理",
+    "seq": 33
+  },
+  {
+    "student_hash": "f47f43953d0a755a",
+    "name_masked": "王*彤",
+    "major": "信息资源管理",
+    "seq": 34
+  },
+  {
+    "student_hash": "0e589e9b7c4017d1",
+    "name_masked": "俞*文",
+    "major": "档案学",
+    "seq": 35
+  },
+  {
+    "student_hash": "0f1106894adef8f4",
+    "name_masked": "成*",
+    "major": "信息资源管理",
+    "seq": 36
+  },
+  {
+    "student_hash": "31e6309e5cbb6b33",
+    "name_masked": "何*萱",
+    "major": "信息资源管理",
+    "seq": 37
+  },
+  {
+    "student_hash": "8215eea16377255a",
+    "name_masked": "胡*宁",
+    "major": "信息资源管理",
+    "seq": 38
+  },
+  {
+    "student_hash": "9d41b105fecbbbc7",
+    "name_masked": "董*叶",
+    "major": "档案学",
+    "seq": 39
+  },
+  {
+    "student_hash": "fcbe9a842ce34213",
+    "name_masked": "王*雨",
+    "major": "信息资源管理",
+    "seq": 40
+  },
+  {
+    "student_hash": "68fc91cb3be7cf15",
+    "name_masked": "曹*",
+    "major": "信息资源管理",
+    "seq": 41
+  },
+  {
+    "student_hash": "87e6d7aa7dc37287",
+    "name_masked": "高*涵",
+    "major": "档案学",
+    "seq": 42
+  },
+  {
+    "student_hash": "95186baeb6f17f5b",
+    "name_masked": "顾*",
+    "major": "档案学",
+    "seq": 43
+  },
+  {
+    "student_hash": "e47c72c353f9e4c3",
+    "name_masked": "周*颖",
+    "major": "档案学",
+    "seq": 44
+  },
+  {
+    "student_hash": "765f338e1829dd22",
+    "name_masked": "艾*****提",
+    "major": "档案学",
+    "seq": 45
+  },
+  {
+    "student_hash": "d0f7d8f6362de1d0",
+    "name_masked": "周*莹",
+    "major": "信息资源管理",
+    "seq": 46
+  },
+  {
+    "student_hash": "a206fd5869029c27",
+    "name_masked": "顾*昊",
+    "major": "信息资源管理",
+    "seq": 47
+  },
+  {
+    "student_hash": "4e0d516c6805a105",
+    "name_masked": "李*婷",
+    "major": "档案学",
+    "seq": 48
+  },
+  {
+    "student_hash": "6f344d6ca6b448fa",
+    "name_masked": "谢*翰",
+    "major": "档案学",
+    "seq": 49
+  },
+  {
+    "student_hash": "812ce673f38a9e46",
+    "name_masked": "瞿*睿",
+    "major": "信息资源管理",
+    "seq": 50
+  },
+  {
+    "student_hash": "928b1b92446e86cf",
+    "name_masked": "王*佳",
+    "major": "档案学",
+    "seq": 51
+  },
+  {
+    "student_hash": "43bd990b5e0ca30b",
+    "name_masked": "胡*圆",
+    "major": "信息资源管理",
+    "seq": 52
+  },
+  {
+    "student_hash": "979ac299266b64bd",
+    "name_masked": "沈*",
+    "major": "信息资源管理",
+    "seq": 53
+  },
+  {
+    "student_hash": "8c18b1572ea73d99",
+    "name_masked": "瞿*媛",
+    "major": "信息资源管理",
+    "seq": 54
+  },
+  {
+    "student_hash": "04b0b4cf57363ce7",
+    "name_masked": "武*雨",
+    "major": "档案学",
+    "seq": 55
+  },
+  {
+    "student_hash": "cf72c7ec389062e7",
+    "name_masked": "华*源",
+    "major": "信息资源管理",
+    "seq": 56
+  },
+  {
+    "student_hash": "dfab6e4f5e6f0ff6",
+    "name_masked": "魏*琪",
+    "major": "档案学",
+    "seq": 57
+  },
+  {
+    "student_hash": "850086868e4f1352",
+    "name_masked": "陆*琳",
+    "major": "信息资源管理",
+    "seq": 58
+  },
+  {
+    "student_hash": "a74bce5172eba14f",
+    "name_masked": "于*语",
+    "major": "信息资源管理",
+    "seq": 59
+  },
+  {
+    "student_hash": "4d4150493f8a9954",
+    "name_masked": "赵*佳",
+    "major": "信息资源管理",
+    "seq": 60
+  },
+  {
+    "student_hash": "f714e0cda2ec24e2",
+    "name_masked": "王*岑",
+    "major": "档案学",
+    "seq": 61
+  },
+  {
+    "student_hash": "4e277a8e1edcb808",
+    "name_masked": "王*嫣",
+    "major": "信息资源管理",
+    "seq": 62
+  },
+  {
+    "student_hash": "b231d45527776c32",
+    "name_masked": "杨*淳",
+    "major": "信息资源管理",
+    "seq": 63
+  },
+  {
+    "student_hash": "a1bcd274b823f276",
+    "name_masked": "邢*鑫",
+    "major": "档案学",
+    "seq": 64
+  },
+  {
+    "student_hash": "6b6d01729aefa5a3",
+    "name_masked": "周*凡",
+    "major": "档案学",
+    "seq": 65
+  },
+  {
+    "student_hash": "4b656018453d44df",
+    "name_masked": "林*辰",
+    "major": "档案学",
+    "seq": 66
+  },
+  {
+    "student_hash": "4c3142c61f9d7255",
+    "name_masked": "李*玥",
+    "major": "信息资源管理",
+    "seq": 67
+  },
+  {
+    "student_hash": "1cef626fa4bc774f",
+    "name_masked": "王*帅",
+    "major": "信息资源管理",
+    "seq": 68
+  },
+  {
+    "student_hash": "408197f480f5ff5e",
+    "name_masked": "熊*淇",
+    "major": "档案学",
+    "seq": 69
+  },
+  {
+    "student_hash": "3f77f67c17d04f1a",
+    "name_masked": "嘎**玛",
+    "major": "档案学",
+    "seq": 70
+  },
+  {
+    "student_hash": "ad80f92b530777c3",
+    "name_masked": "贵**吉",
+    "major": "档案学",
+    "seq": 71
+  },
+  {
+    "student_hash": "b886e71880b05251",
+    "name_masked": "张*文",
+    "major": "信息资源管理",
+    "seq": 72
+  },
+  {
+    "student_hash": "a7e46946f933a1b5",
+    "name_masked": "王*",
+    "major": "档案学",
+    "seq": 73
+  },
+  {
+    "student_hash": "feaf41c7ba24afa8",
+    "name_masked": "俞*锋",
+    "major": "信息资源管理",
+    "seq": 74
+  },
+  {
+    "student_hash": "e64deb929fc73c94",
+    "name_masked": "戴*阳",
+    "major": "信息资源管理",
+    "seq": 75
+  }
+]
