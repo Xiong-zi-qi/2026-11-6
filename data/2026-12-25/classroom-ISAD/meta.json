@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "classroom_id": "ISAD",
-  "exported_at": "2026-12-25T11:17:01.679Z",
+  "exported_at": "2026-12-25T11:20:30.879Z",
   "source": "ClassFlow",
   "privacy": "student_hash=sha256(salt+学号) 前 16 位；姓名已掩码；不写入原始学号、教师口令与正确答案",
   "counts": {
